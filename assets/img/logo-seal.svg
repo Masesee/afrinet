@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="100" cy="100" r="91"/>
+
+  <!-- ground -->
+  <path d="M23 134h154"/>
+
+  <!-- mill body with sawtooth roof -->
+  <path d="M62 134V101h13v11h12v-15h12v16h11v-16h12v37"/>
+
+  <!-- chimney -->
+  <path d="M120 101V64h9v37"/>
+
+  <!-- sprout above chimney -->
+  <path d="M124.5 64V50"/>
+  <path d="M124.5 55c-7.5 0-11-4.5-11-10 6.5 0 11 3.5 11 10Z"/>
+  <path d="M124.5 50c7 0 10.5-4 10.5-9.5-6 0-10.5 3.5-10.5 9.5Z"/>
+
+  <!-- cloud -->
+  <path d="M143 78c0-3.6 3-6.5 6.6-6.5 1 0 2 .2 2.8.6A7.8 7.8 0 0 1 167 76c3.3 0 6 2.6 6 5.9s-2.7 5.9-6 5.9h-18.2c-3.2 0-5.8-2.5-5.8-5.8Z"/>
+
+  <!-- left tree -->
+  <path d="M43 134v-10"/>
+  <path d="M43 124c-6.6 0-11-4.4-11-10.3 0-5.6 4-9.6 9.2-9.6 1.6-5.2 5.4-8.3 10-8.3 5.6 0 9.8 3.9 10.6 9.4 4.6.6 7.8 4.2 7.8 8.7 0 6-4.4 10.1-10.6 10.1Z"/>
+
+  <!-- right tree -->
+  <path d="M157 134v-9"/>
+  <path d="M157 125c-5.8 0-9.6-3.9-9.6-9 0-4.9 3.5-8.4 8-8.4 1.4-4.6 4.7-7.3 8.7-7.3 4.9 0 8.6 3.4 9.3 8.2 4 .5 6.8 3.7 6.8 7.6 0 5.2-3.9 8.9-9.3 8.9Z"/>
+
+  <!-- soil ticks -->
+  <path d="M34 142h9M70 142h14M120 142h10M152 142h12"/>
+</svg>
