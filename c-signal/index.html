@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Afrinet Carbon — Sample C: Signal</title>
+<meta name="description" content="Design sample C for Afrinet Carbon.">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Afrinet Carbon home">
+    <img src="../assets/logo-mark.png" alt="">
+    <span>Afrinet Carbon</span>
+  </a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+  <nav class="nav__menu" id="nav-menu" aria-label="Primary">
+    <a href="#what">What we do</a>
+    <a href="#how">How it works</a>
+    <a href="#project">Project</a>
+    <a href="#partners">Partners</a>
+    <a class="nav__cta" href="#contact">Talk to us</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero__copy">
+      <p class="eyebrow"><span></span>Carbon infrastructure for African producers</p>
+      <h1>Carbon removal, built with the people who grow it.</h1>
+      <p class="lede">Afrinet Carbon connects farmers, mills and entrepreneurs to the global carbon market. We turn agricultural waste into removal — and removal into income that stays local.</p>
+      <div class="actions">
+        <a class="btn btn--green" href="#how">Explore the model</a>
+        <a class="btn btn--ghost" href="#contact">Talk to us</a>
+      </div>
+      <p class="micro">Youth-led · Est. 2023 · Ndhiwa, Homa Bay County</p>
+    </div>
+
+    <div class="hero__panel" aria-hidden="true">
+      <div class="panel__top">
+        <span class="mono">System map</span>
+        <span class="panel__status"><i></i>Local → global</span>
+      </div>
+      <svg class="diagram" viewBox="0 0 480 520" role="img" aria-label="Diagram: agricultural waste becomes biochar, then carbon removal, then a credit; income returns to producers.">
+        <title>From agricultural waste to income</title>
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#0b7a43"></path>
+          </marker>
+        </defs>
+
+        <path class="loop" d="M370,420 C430,420 440,360 440,280 C440,160 400,88 314,88" fill="none" stroke="#9bb8a4" stroke-width="1.5" stroke-dasharray="5 6" marker-end="url(#arrow)"></path>
+        <text class="loop-label" x="452" y="250" transform="rotate(90 452 250)">income returns</text>
+
+        <g class="node">
+          <rect x="60" y="50" width="250" height="76" rx="4"></rect>
+          <text class="node-num" x="80" y="78">01</text>
+          <text class="node-title" x="80" y="100">Agricultural waste</text>
+          <text class="node-sub" x="80" y="115">Bagasse, collected at the mill</text>
+        </g>
+        <line class="link" x1="185" y1="126" x2="185" y2="158" marker-end="url(#arrow)"></line>
+
+        <g class="node">
+          <rect x="60" y="164" width="250" height="76" rx="4"></rect>
+          <text class="node-num" x="80" y="192">02</text>
+          <text class="node-title" x="80" y="214">Biochar</text>
+          <text class="node-sub" x="80" y="229">Pyrolysis locks the carbon</text>
+        </g>
+        <line class="link" x1="185" y1="240" x2="185" y2="272" marker-end="url(#arrow)"></line>
+
+        <g class="node">
+          <rect x="60" y="278" width="250" height="76" rx="4"></rect>
+          <text class="node-num" x="80" y="306">03</text>
+          <text class="node-title" x="80" y="328">Removal</text>
+          <text class="node-sub" x="80" y="343">Documented for verification</text>
+        </g>
+        <line class="link" x1="185" y1="354" x2="185" y2="386" marker-end="url(#arrow)"></line>
+
+        <g class="node node--accent">
+          <rect x="60" y="392" width="250" height="76" rx="4"></rect>
+          <text class="node-num" x="80" y="420">04</text>
+          <text class="node-title" x="80" y="442">Credit &amp; income</text>
+          <text class="node-sub" x="80" y="457">Sold globally, shared locally</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <div><span class="mono">Founded</span><strong>2023</strong></div>
+    <div><span class="mono">Project base</span><strong>Ndhiwa, Homa Bay</strong></div>
+    <div><span class="mono">Feedstock</span><strong>Sugarcane bagasse</strong></div>
+    <div><span class="mono">Framework</span><strong>SDG 1 · 7 · 13</strong></div>
+  </section>
+
+  <section class="what" id="what">
+    <header class="section-head">
+      <p class="mono">What we do</p>
+      <h2>A market layer for African carbon.</h2>
+      <p>Four goals, one operating model. We do the technical and commercial work that lets producers participate — and get paid.</p>
+    </header>
+    <div class="cards">
+      <article class="card" data-reveal>
+        <span class="card__num">01</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h11M12 5l7 7-7 7"/><circle cx="4" cy="12" r="1.6"/></svg>
+        <h3>Market access</h3>
+        <p>A route to carbon credit trading for farmers, mills and small enterprises that have been locked out.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="card__num">02</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8h7a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8"/></svg>
+        <h3>Economic empowerment</h3>
+        <p>Carbon sequestration becomes a new income line, not another cost for the people managing the land.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="card__num">03</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+        <h3>Clean energy</h3>
+        <p>Cleaner energy and better use of agricultural waste across the communities we work with.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="card__num">04</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-6 3-10 8-12-1 8-4 11-8 12Z"/><path d="M12 21C9 15 6 12 3 11c1 6 4 9 9 10Z"/></svg>
+        <h3>Climate resilience</h3>
+        <p>Biochar returns to the soil, improving moisture retention and helping farms hold up in a changing climate.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="how__intro">
+      <p class="mono">How it works</p>
+      <h2>One chain.<br>Four links.</h2>
+      <p>Every link is documented, because the market runs on proof.</p>
+      <p class="counter"><span id="step-now">01</span> / 04</p>
+    </div>
+    <ol class="how__steps">
+      <li data-step="1" class="is-active">
+        <span class="mono">01 — Organise</span>
+        <h3>Start at the source.</h3>
+        <p>We work with farmers, mills and community groups to gather agricultural waste where it is produced.</p>
+      </li>
+      <li data-step="2">
+        <span class="mono">02 — Convert</span>
+        <h3>Lock the carbon.</h3>
+        <p>Bagasse becomes biochar through pyrolysis — a stable form of carbon instead of waste that rots or burns.</p>
+      </li>
+      <li data-step="3">
+        <span class="mono">03 — Verify</span>
+        <h3>Make it provable.</h3>
+        <p>Projects are documented and structured for independent verification and credit issuance.</p>
+      </li>
+      <li data-step="4">
+        <span class="mono">04 — Connect</span>
+        <h3>Return the value.</h3>
+        <p>Credits reach global buyers. The income returns to the people who did the work.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="project" id="project">
+    <figure class="project__media" data-reveal>
+      <img src="../assets/img/cane-bundles-640.jpg" alt="Harvested sugarcane bundled in the field" width="640" height="427" loading="lazy">
+      <figcaption><span class="mono">Ndhiwa, Homa Bay County</span> Feedstock at the source.</figcaption>
+    </figure>
+    <div class="project__copy">
+      <p class="mono">Flagship project</p>
+      <h2>A removal project with a known source.</h2>
+      <p>Our first project sits in Ndhiwa, beside the sugar mills that produce the feedstock. Bagasse is converted to biochar and applied back to farmland — removal with a traceable origin and a local benefit.</p>
+      <dl class="project__facts">
+        <div><dt>Founded</dt><dd>2023</dd></div>
+        <div><dt>Process</dt><dd>Pyrolysis</dd></div>
+        <div><dt>Output</dt><dd>Biochar</dd></div>
+        <div><dt>Alignment</dt><dd>SDG 1 · 7 · 13</dd></div>
+      </dl>
+      <a class="link" href="mailto:info@afrinetcarbon.com?subject=Project%20brief">Request the project brief <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="partners" id="partners">
+    <header class="partners__head">
+      <p class="mono">Working with</p>
+      <h2>The organisations behind the work.</h2>
+      <p>We have worked and collaborated with:</p>
+    </header>
+    <ul class="partner-grid">
+      <li><img src="../assets/partners/camak-logo.png" alt="CAMAK — Carbon Markets Association of Kenya"><span>CAMAK</span></li>
+      <li><img src="../assets/partners/eik-logo.png" alt="EIK"><span>EIK</span></li>
+      <li><img src="../assets/partners/air-miners-logo.png" alt="Air Miners"><span>Air Miners</span></li>
+      <li><img src="../assets/partners/University-Logo-Vertical-small-2.png" alt="Strathmore University"><span>Strathmore University</span></li>
+      <li><img src="../assets/partners/chobo.png" alt="Chobo Investments Co. Ltd"><span>Chobo Investments</span></li>
+      <li><img src="../assets/partners/Equity_Group_Logo.png" alt="Equity Group"><span>Equity Group</span></li>
+      <li><img src="../assets/partners/East_African_Breweries_EABL_2022_Logo.png" alt="East African Breweries"><span>EABL</span></li>
+      <li><img src="../assets/partners/south-pole.png" alt="South Pole"><span>South Pole</span></li>
+      <li><img src="../assets/partners/eu.png" alt="European Entrepreneurs CEA-PME"><span>European Entrepreneurs</span></li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <p class="mono">For farmers, mills &amp; producers</p>
+      <h2>Bring your feedstock into the chain.</h2>
+      <p>If you have waste, land or a cooperative, we can explore a project together.</p>
+      <a class="btn btn--white" href="mailto:info@afrinetcarbon.com?subject=Project%20enquiry">Start a conversation</a>
+    </div>
+    <div>
+      <p class="mono">For buyers &amp; partners</p>
+      <h2>Source removal with a traceable origin.</h2>
+      <p>Speak to us about high-integrity biochar removal and the documentation behind it.</p>
+      <a class="btn btn--outline" href="mailto:info@afrinetcarbon.com?subject=Dossier%20request">Request the dossier</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <a class="brand brand--foot" href="#top">
+      <img src="../assets/logo-mark.png" alt="">
+      <span>Afrinet Carbon</span>
+    </a>
+    <p>Carbon markets, opened to the people who do the work.</p>
+  </div>
+  <div class="foot__grid">
+    <div>
+      <p class="mono">Explore</p>
+      <a href="#what">What we do</a>
+      <a href="#how">How it works</a>
+      <a href="#project">Project</a>
+      <a href="#partners">Partners</a>
+    </div>
+    <div>
+      <p class="mono">Contact</p>
+      <a href="mailto:info@afrinetcarbon.com">info@afrinetcarbon.com</a>
+      <span>Ndhiwa, Homa Bay County, Kenya</span>
+    </div>
+    <div>
+      <p class="mono">Alignment</p>
+      <span>SDG 1 · No poverty</span>
+      <span>SDG 7 · Clean energy</span>
+      <span>SDG 13 · Climate action</span>
+    </div>
+  </div>
+  <div class="foot__base">
+    <span>© 2026 Afrinet Carbon Ltd</span>
+    <span>Design sample C — Signal</span>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav__toggle');
+  const menu = document.querySelector('.nav__menu');
+  toggle?.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    menu.classList.toggle('is-open', !open);
+  });
+  menu?.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.classList.remove('is-open');
+    }
+  });
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+
+  const steps = [...document.querySelectorAll('.how__steps li')];
+  const now = document.getElementById('step-now');
+  const stepObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        steps.forEach((s) => s.classList.remove('is-active'));
+        entry.target.classList.add('is-active');
+        if (now) now.textContent = entry.target.dataset.step.padStart(2, '0');
+      }
+    });
+  }, { rootMargin: '-45% 0px -45% 0px' });
+  steps.forEach((s) => stepObserver.observe(s));
+</script>
+</body>
+</html>
